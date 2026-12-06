@@ -6,6 +6,8 @@
 - 角色：个人独立开发（需求 → 设计 → 实现 → 回归测试）
 - 技术栈：Python 3.10+ · SQL · SQLite · 双 GUI（tkinter 桌面版 / 零依赖 Web 版，均仅用标准库）；测试使用 pytest
 
+> **数据说明**：`data/sample_bills/` 里的 3 张卡 × 12 个月账单是生成的**模拟数据**，不是真实银行账单；`fixtures/expected_bills.csv` 的期望值由 `scripts/generate_fixtures.py` 中的独立参考实现生成（不复用领域代码），用于回归对比，不是人工对账结果。
+
 ---
 
 ## 1. 项目特性
